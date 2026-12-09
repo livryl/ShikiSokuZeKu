@@ -1,5 +1,16 @@
 # Changelog
 
+## Ver.1.0.6
+Added
+
+- Voice: Support for Irodori-tts-v5 has been added; you can switch from v4 in the settings screen.
+
+To use it, you will need the comfy_IrodoriTTS_v5 custom node.
+Please download the ZIP file if you wish to use it.
+(It is not required if you do not intend to use it.)
+
+You can find the ZIP file and installation instructions on the repository's main page.
+
 ## Ver.1.0.5
 
 ### Added
