@@ -1,0 +1,22 @@
+[How to install the v5 nodes]
+1. Unzip `comfy_IrodoriTTS_v5.zip`.
+2. Place the resulting `comfy_IrodoriTTS_v5` folder (the entire folder) into `ComfyUI\custom_nodes\`.
+(You can leave the v4 `comfy_IrodoriTTS` folder as is.)
+*Note: Simply placing the `irodori_v5` subfolder inside will not work; you must include the outer folder.*
+
+The correct structure should look like this:
+custom_nodes\
+comfy_IrodoriTTS_v5\
+__init__.py        ← Ensure this file is present
+nodes.py
+requirements.txt
+irodori_v5\
+(If unzipping results in a nested structure like `comfy_IrodoriTTS_v5\comfy_IrodoriTTS_v5\`, use the inner folder.)
+If you find only the `irodori_v5` folder directly under `custom_nodes`, please delete it.
+3. Place the v5 model (`.safetensors` file) into `ComfyUI\models\checkpoints\` (if you have already installed it, you don't need to do anything).
+4. Restart ComfyUI and check the startup logs to see if the message "[IrodoriTTS v5] ノードを読み込めませんでした" (Failed to load [IrodoriTTS v5] nodes) appears.
+- If it does, please share the error message shown below it (this is often caused by missing libraries).
+5. Replace `Data\tts_core.py` with the new version, then restart the UI.
+6. Go to ⚙Settings; if the warning message has disappeared, the installation was successful.
+
+It might be possible to use just the nodes, but since Claude created this, I don’t know the details.
