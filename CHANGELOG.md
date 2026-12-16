@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.0.7 (Changes from v1.0.6)
+
+### Music: Support for ACE Music Flash
+- Added a model capable of generating songs with vocals (switch via ⚙Settings > Music).
+- Added a **Lyrics** field (displayed when using ACE-Step / Flash; leave blank for instrumental tracks).
+- Prompt expansion now uses an "overwrite prompt field" approach (can be reverted using the ↩ button).
+- Requirements: ComfyUI (version from 2026/12/11 or later) + `ace_music_v1_flash_int8_convrot.safetensors`.
+- Note: Source audio and negative prompts are not supported.
+
+### Video: Support for GGUF Version (Optional; disabled by default)
+- Enable via "GGUF Mode" under ⚙Settings > Video.
+- Requirements: ComfyUI-GGUF + Ref2VA GGUF model + ComfyUI launch option `--bf16-unet`.
+- Q3 or higher is recommended (Q2_K results in noise).
+- Processing time per step is approximately twice as long compared to the standard version (tested on an RTX 3060 12GB). The standard version is recommended for general use.
+
+### Video: Other Updates
+- Added selectable attention optimization methods (None / SageAttention / Block Sparse Attention).
+- Seed selection feature (generate three previews, then choose one for the final output).
+- Added support for residual caching (experimental; requires a separately distributed node).
+- Option to save without audio (useful for troubleshooting errors).
+
 ## Ver.1.0.6
 Added
 
