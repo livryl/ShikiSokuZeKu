@@ -16,7 +16,7 @@ Generate images, videos, voices and music from a single interface.
 Please note that this app is primarily in Japanese.
 If you wish to use it in another language, please enable your browser's built-in translation feature.
 
-### Download (zip) → https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.0.6
+### Download (zip) → https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.0.7
 
 Please use the zip file listed under **Assets** on the release page (not "Source code").
 
@@ -32,20 +32,21 @@ Please use the zip file listed under **Assets** on the release page (not "Source
 - Optional prompt expansion / translation (Japanese to English)
 
 ### Video Generation
-- MiniMax H3 support
+- MiniMax H3 (GGUF) support
 - Reference image and audio guidance
 - Multi-scene generation
 - Automatic scene stitching
 - Long-form video workflow
+- Seed finder
 
 ### Voice Generation
-- Irodori-TTS integration
+- Irodori-TTS v4 / v5 integration
 - Voice cloning
 - Voice Design support
 - Emoji-based emotion control
 
 ### Music Generation
-- Stable Audio 3 & Acestep 1.5 integration
+- Stable Audio 3 / Acestep 1.5 / ACE Music Flash integration
 - Music and sound effect generation
 - Optional prompt enhancement
 
@@ -103,6 +104,8 @@ Special thanks to the ComfyUI community and the developers of:
 - ComfyUI
 - MiniMax H3
 - Stable Audio 3
+- Ace Step 1.5
+- Ace Music Flash
 - Irodori-TTS
 - Various custom node contributors
 
