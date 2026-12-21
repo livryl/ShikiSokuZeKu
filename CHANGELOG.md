@@ -1,5 +1,19 @@
 # Changelog
 
+## Ver.1.0.8
+
+### Setup
+- Improved the initial setup process by providing clearer instructions on where to obtain the required files.
+- Added automatic detection of missing models and custom nodes, allowing users to select and download supported files directly from the Setup tab.
+
+### Video
+- Added support for ComfyUI-MiniMaxH3-Accelerator.
+
+### Voice
+- Added support for Irodori-TTS-v5-Small-PDD (4-step and 2-step).
+- Added support for the 24kHz Decoder.
+
+
 ## v1.0.7 (Changes from v1.0.6)
 
 ### Music: Support for ACE Music Flash
