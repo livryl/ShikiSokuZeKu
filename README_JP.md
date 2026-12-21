@@ -4,7 +4,7 @@
 
 ComfyUIを簡単に扱うための統合UIです。
 
-### ダウンロード(zip) → https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.0.7
+### ダウンロード(zip) → https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.0.8
 
 リリースページ下部の **Assets** にある zip をダウンロードしてください(「Source code」ではありません)。
 
