@@ -1,5 +1,11 @@
 # Changelog
 
+## Ver.1.0.8B
+
+### Setup
+- Fixed an issue where the Setup tab was not displayed correctly.
+
+
 ## Ver.1.0.8
 
 ### Setup
