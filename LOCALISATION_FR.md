@@ -5,7 +5,7 @@ Pour obtenir les informations les plus à jour, veuillez consulter le fichier RE
 
 ### Télécharger https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.01FR
 
-Application originale : **2026 ATF Livryl**, <https://x.com/ATFzwei>.
+Application originale : **2026 ATF Livryl**, <https://x.com/ATFdrei>.
 
 Cette version traduit les commandes, aides, messages, erreurs, commentaires et docstrings des modules Python, le JavaScript associé, les huit guides, le fichier de présentation et les titres de 26 nœuds dans les workflows. Le nom de l'application et son logo calligraphié sont conservés.
 

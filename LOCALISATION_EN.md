@@ -5,7 +5,7 @@ For the most up-to-date information, please refer to README.md.
 
 ### Download https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.01EN
 
-This edition localizes the supplied Japanese source distribution into English. Original application credit: **2026 ATF Livryl**, <https://x.com/ATFzwei>.
+This edition localizes the supplied Japanese source distribution into English. Original application credit: **2026 ATF Livryl**, <https://x.com/ATFdrei>.
 
 ## Scope
 
