@@ -8,13 +8,15 @@ ComfyUIを簡単に扱うための統合UIです。
 
 リリースページ下部の **Assets** にある zip をダウンロードしてください(「Source code」ではありません)。
 
+※ 英語版・フランス語版のローカライズ([LOCALISATION_EN.md](LOCALISATION_EN.md) / [LOCALISATION_FR.md](LOCALISATION_FR.md))は、ファンの方が提供してくださったコミュニティ版です。旧バージョンをもとにしていて、その後のアップデートには対応していません。
+
 ## 主な機能
 
 - **画像**: 画像生成(T2I)/ 画像から画像(I2I)/ PNG Info 読込
   - 対応タイプ: Anima / SDXL / Krea2 / Flux2 Klein / Z-Image
 - **動画**: MiniMax H3(参照画像・音声 / シーン分割で長尺 / シード探し / 高速化 / GGUF対応)
 - **音楽**: Stable Audio 3 / ACE-Step 1.5 / ACE Music Flash
-- **音声**: Irodori-TTS v4・v5(リファレンス音声 / スタイル指定 / 絵文字・タグパレット)
+- **音声**: Irodori-TTS v5(リファレンス音声 / スタイル指定 / 絵文字・タグパレット)
 - **便利機能**: サムネ付きモデル一覧 / LoRA管理 / プロンプト拡張(日本語→英語にも使えます)/ タグ予測変換
 
 ## 必要なもの
@@ -68,7 +70,7 @@ ComfyUIを簡単に扱うための統合UIです。
 - モデル4つ
   - diffusion_models: `minimax_h3_ref2va_pruned_int8_convrot.safetensors`
   - text_encoders: `qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors`
-  - vae: `minimax_h3_video_vae_fp16.safetensors`
+  - vae: `minimax_h3_video_vae_int8_convrot.safetensors`(高速デコード版・標準。fp16版も使えます)
   - vae: `minimax_h3_audio_vae_fp32.safetensors`
 
 以下は任意です。
@@ -101,18 +103,16 @@ ComfyUIを簡単に扱うための統合UIです。
 
 ### 音声(Irodori-TTS)
 
-使うモデルの世代に合わせてノードを入れ、ComfyUI を再起動してください(両方入れても使えます)。
+v1.0.8 から Irodori-TTS は **v5 のみ**対応です(v4対応は終了しました)。
 
-- **v4**: カスタムノード jupo-ai/comfy_IrodoriTTS
-  - checkpoints: 例 `Irodori-TTS-v4.1-Small.safetensors`
-  - 新しいモデルでは、ノード側の対応が必要な場合があります
-- **v5**: カスタムノード `comfy_IrodoriTTS_v5`(別配布)
-  - checkpoints: Irodori-TTS v5 のモデル
+- カスタムノード `comfy_IrodoriTTS_v5`(別配布)を入れ、ComfyUI を再起動してください
+- checkpoints: Irodori-TTS v5 のモデル
 
 ### プロンプト拡張(任意・T2I / I2I / 動画 / 音楽)
 
 - text_encoders: `qwen3.5_2b_bf16.safetensors`(入手先: HuggingFace の Comfy-Org/Qwen3.5)
 - `Data\workflow_audio.json`(拡張の部品として使います)
+- ⚙設定 > 一般の「プロンプト拡張機能を使う」で ON / OFF できます(初期は OFF)。モデルか `workflow_audio.json` が無い間は、ON でも拡張の欄は表示されません
 
 ## タグ予測変換のデータ(任意・同梱していません)
 
@@ -145,7 +145,7 @@ ON にする時は、ComfyUI の output / input フォルダを指定してく�
 1. UIを「⏻ 終了」で止める
 2. 念のため、今の `Data` フォルダをコピーしてバックアップする
 3. 新しいファイルを、今のフォルダに**上書きコピー**する(フォルダごと削除して入れ直さない)
-4. UIを起動して、右上が `v1.07` になっていれば完了
+4. UIを起動して、右上が `v1.0.8` になっていれば完了
 
 **`Data` の中で残すもの**
 - `outputs\`(生成物)/ `venv\` / `thumbs\`
@@ -154,6 +154,7 @@ ON にする時は、ComfyUI の output / input フォルダを指定してく�
 - 自動で作られた `workflow_sdxl.json` など
 
 `workflow_api.json` / `workflow_audio.json` / `manual\` を自分で編集している場合は、上書き前に控えてください。
+以前の `models.json` / `nodes.json` には、v4.1 のモデルや v4 ノードの項目が残る場合があります。不要であれば削除してください。次回、標準の内容で作り直されます。
 新しい機能を使う場合は、「機能ごとに必要なもの」のモデル・ノードを追加してください。
 
 ## 困った時
@@ -166,6 +167,10 @@ ON にする時は、ComfyUI の output / input フォルダを指定してく�
   - 起動中のUIを終了してから、起動し直してください
 - **動画・音楽・音声のタブが出ない**
   - 対応する `*_core.py` が `Data` にあるか確認してください。ある場合は `anima_ui.log` に理由が出ます
+- **ACE Music Flash がほぼ無音・ノイズになる**
+  - ComfyUI を `--use-sage-attention` で起動していると起きる場合があります。`--use-pytorch-cross-attention` で起動し直してください
+- **SageAttention で `HostBuffer.read_file_slice failed` が出る**
+  - ComfyUI の起動オプションに `--disable-pinned-memory` を付けると解消する場合があります
 - **モデルが一覧に出ない**
   - ComfyUI 側で見えているか確認して、モデル横の 🔄 で再読込してください
 - **「ComfyUIから見えないモデル」と警告が出る**

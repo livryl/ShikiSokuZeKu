@@ -16,6 +16,8 @@ Generate images, videos, voices and music from a single interface.
 Please note that this app is primarily in Japanese.
 If you wish to use it in another language, please enable your browser's built-in translation feature.
 
+Community localizations: the [English](LOCALISATION_EN.md) and [French](LOCALISATION_FR.md) editions were kindly provided by a fan. They are based on an older version and do not include later updates.
+
 ### Download (zip) → https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.0.8B
 
 Please use the zip file listed under **Assets** on the release page (not "Source code").
@@ -40,7 +42,7 @@ Please use the zip file listed under **Assets** on the release page (not "Source
 - Seed finder
 
 ### Voice Generation
-- Irodori-TTS v4 / v5 integration
+- Irodori-TTS v5 integration (v4 support ended in v1.0.8)
 - Voice cloning
 - Voice Design support
 - Emoji-based emotion control
@@ -61,7 +63,7 @@ Additional requirements (models and custom nodes) depend on which features you w
 ## Installation
 
 1. Start ComfyUI
-2. Download the zip from the [Releases page](https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.02) and extract it
+2. Download the zip from the [Releases page](https://github.com/livryl/ShikiSokuZeKu/releases/tag/v1.0.8B) and extract it
 3. Run `start.bat`
 4. Open the interface in your browser
 
@@ -76,8 +78,8 @@ Detailed setup instructions (in Japanese) are available in:
 |--------|--------|
 | Images | ComfyUI |
 | Video | MiniMax H3 |
-| Voice | Irodori-TTS |
-| Music | Stable Audio 3 |
+| Voice | Irodori-TTS v5 |
+| Music | Stable Audio 3 / ACE-Step 1.5 / ACE Music Flash |
 
 ## Notes
 
@@ -86,6 +88,7 @@ Detailed setup instructions (in Japanese) are available in:
 - Some workflows may require additional custom nodes.
 - Tested mainly with RTX 3060 12GB.
 - Image generation is mainly tested with Anima. Other model types (SDXL, Krea2, Flux2 Klein, Z-Image) are experimental.
+- If ACE Music Flash produces near-silence or noise, check whether ComfyUI was started with `--use-sage-attention`. Restarting ComfyUI with `--use-pytorch-cross-attention` fixed this in the author's environment.
 - Tag autocomplete data is not included, because it is distributed externally.
   Download it from [here](https://civitai.com/models/2018479/danbooru-tag-complete-csv-tagcompleteand), then place `danbooru.csv` (required) and `danbooru-jp.csv` (Japanese translations, optional) in the `Data` folder.
   The files in the zip have different names, so they need to be renamed. See [README_JP.md](README_JP.md) for details.
@@ -114,5 +117,5 @@ Special thanks to the ComfyUI community and the developers of:
 2026 ATF (えーてぃーえふ) Livryl
 https://x.com/ATFzwei
 
-🌐 Official Website（Japanese text onry）
+🌐 Official Website (Japanese text only)
 https://sites.google.com/view/ashentownfusion
