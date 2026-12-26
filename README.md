@@ -72,6 +72,18 @@ Detailed setup instructions (in Japanese) are available in:
 - [README_JP.md](README_JP.md)
 - `README_setup.txt` (included in the zip)
 
+## Setup tab
+
+With ComfyUI running, the Setup tab can check for missing models and custom nodes and help install the supported ones, so you do not have to find every file and place it in the right folder yourself.
+
+- **Models**: missing files can be downloaded directly from their distributors into the correct ComfyUI folders, with resume, cancellation, free-space checks, and no overwriting of existing files.
+  - Examples: Qwen3.5 2B, Anima VAE/text encoder, MiniMax H3, Stable Audio 3, ACE-Step 1.5, and ACE Music Flash.
+  - Still manual: the Anima model itself, the MiniMax H3 Turbo LoRA, and Irodori-TTS v5 models.
+- **Custom nodes**: installation help is available for `comfy_IrodoriTTS_v5`, `comfy_ShikiSoku_H3Cache`, ComfyUI-KJNodes, ComfyUI-GGUF, and ComfyUI-MiniMaxH3-Accelerator. Existing folders are not overwritten, and ComfyUI must be restarted after installation.
+- The ComfyUI location is detected automatically and can be overridden in the settings.
+
+Some downloads are large. Please check your free disk space and each distributor's license and terms before downloading.
+
 ## Supported Generators
 
 | Type | Backend |
