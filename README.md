@@ -115,7 +115,7 @@ Special thanks to the ComfyUI community and the developers of:
 ## Author
 
 2026 ATF (えーてぃーえふ) Livryl
-https://x.com/ATFzwei
+https://x.com/ATFdrei
 
 🌐 Official Website (Japanese text only)
 https://sites.google.com/view/ashentownfusion

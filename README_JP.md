@@ -189,7 +189,7 @@ UIの画面は、このPC内(127.0.0.1)だけで開きます。
 
 ## 制作
 
-2026 ATF(えーてぃーえふ) Livryl https://x.com/ATFzwei
+2026 ATF(えーてぃーえふ) Livryl https://x.com/ATFdrei
 
 🌐 オフィシャルウェブサイト https://sites.google.com/view/ashentownfusion
 (キャラクター図鑑・自作ゲーム・他のツールの紹介はこちら)
